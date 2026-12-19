@@ -1,0 +1,10 @@
+{
+  "primary": "ocean_waves",
+  "primary_category": "ocean_waves",
+  "theme": "Waves on dark coast",
+  "has_animation": false,
+  "source": "static",
+  "image_source": "library_portrait",
+  "portrait": true,
+  "model": "static"
+}
