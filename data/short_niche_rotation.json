@@ -1,0 +1,30 @@
+{
+  "queue": [
+    "fireplace",
+    "rain",
+    "ocean_waves",
+    "river"
+  ],
+  "used": [
+    "rain",
+    "ocean_waves",
+    "river",
+    "rain",
+    "soft_wind",
+    "ocean_waves",
+    "river",
+    "night_forest",
+    "fireplace",
+    "thunder",
+    "river",
+    "ocean_waves",
+    "night_forest",
+    "rain",
+    "fireplace",
+    "thunder",
+    "soft_wind",
+    "night_forest",
+    "soft_wind",
+    "thunder"
+  ]
+}
